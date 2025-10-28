@@ -1,0 +1,1671 @@
+fileFormatVersion: 2
+guid: ac63c6124cba5ad438d67bc0e433146a
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 1
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: node_7c47eb7b_b360_42e7_8b41_757f95d8d8bb
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_d0f2b7c9_a7d1_45e2_bfe3_3ad6b3b8e7e4
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_6e6059e5_488e_4fe1_b23e_751361825500
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_604f7ab1_5659_4762_b94d_cc601334b75d
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_e3b4e83f_58f6_4d09_ad55_de2ecbaf9ce8
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_6780dd1c_4180_4b2c_8add_5b4e03177310
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_1496b932_064a_4ab5_aa93_0b40f594bb19
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_30867b76_7fe8_4fe0_bd0a_6c391b8351a3
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_b2c3e943_f186_42e6_8adf_8f16212e168c
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_a809a961_e2b1_40af_8204_c4f808cdda0c
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_bcab4d71_296b_4d2b_b9df_e2e4f6cef164
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_2a6a9999_b95b_420f_b0ec_8c2e97d2a4b0
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_f64ada31_7ccf_4ad8_8d22_9c1c0529df2c
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_b12ea3d5_a3b8_486c_88ec_16fd2bbfe37c
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_bd2d3260_7109_490d_9b29_6420302eb89e
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_464d92e8_cef8_4ca4_9508_1e23844a7c5e
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_f6873137_2586_4829_b1fc_bbff0c602f6f
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_d0c1494a_4883_4b88_80e6_1047f9a8eb12
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_cf467419_6959_4a02_acf9_a80de8a0c8b8
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_ef878991_95f7_4767_a566_dc018cfff1ee
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_5dbdf3ef_0de4_4882_a33f_e9626e7de0d5
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_df953bab_eb69_4658_85cc_36274508e123
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_4dc8c2c5_4b1d_4e4b_853c_df3eddc7d78d
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_689760eb_53c5_4852_903e_f61897419478
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_3b9bc806_4be1_477e_ab15_b0e437f00fa1
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_a66e6ffc_8b08_4480_913c_af2bc52802d4
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: women(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Camera
+      parentName: women(Clone)
+      position: {x: -7.3588915, y: 4.958309, z: 6.925791}
+      rotation: {x: 0.09062847, y: 0.89379627, z: -0.20997298, w: 0.3857799}
+      scale: {x: 100, y: 100.00001, z: 99.99999}
+    - name: Light
+      parentName: women(Clone)
+      position: {x: -4.0762453, y: 5.903862, z: -1.005454}
+      rotation: {x: 0.52327543, y: -0.34203392, z: 0.72694236, w: 0.28416622}
+      scale: {x: 100.00001, y: 100, z: 100}
+    - name: node_a4b0c7fd_253d_4139_bfe8_d2b2ea851561
+      parentName: women(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.00000003774895, y: 0, z: -0, w: 1}
+      scale: {x: 100, y: 100, z: 100}
+    - name: node_76a56e87_df79_4327_8934_657df7de5cef
+      parentName: node_a4b0c7fd_253d_4139_bfe8_d2b2ea851561
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_7c47eb7b_b360_42e7_8b41_757f95d8d8bb
+      parentName: node_76a56e87_df79_4327_8934_657df7de5cef
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_0ebdf6d9_c660_442f_a692_a2208e16c304
+      parentName: node_7c47eb7b_b360_42e7_8b41_757f95d8d8bb
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_a1eb176e_0e48_4aff_a35b_eac2f5c44d20
+      parentName: node_0ebdf6d9_c660_442f_a692_a2208e16c304
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_d0f2b7c9_a7d1_45e2_bfe3_3ad6b3b8e7e4
+      parentName: node_a1eb176e_0e48_4aff_a35b_eac2f5c44d20
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      parentName: node_d0f2b7c9_a7d1_45e2_bfe3_3ad6b3b8e7e4
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_18a1fdf6_c8bb_4ddf_965c_00282c5369a4
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_18a1fdf6_c8bb_4ddf_965c_00282c5369a4_mesh0
+      parentName: node_18a1fdf6_c8bb_4ddf_965c_00282c5369a4
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_1b1c1c71_5e38_44ad_ae35_ad7c7d80c13e
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_1b1c1c71_5e38_44ad_ae35_ad7c7d80c13e_mesh0
+      parentName: node_1b1c1c71_5e38_44ad_ae35_ad7c7d80c13e
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_1de9965a_4e7e_4b08_a80e_a07c376576e5
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_1de9965a_4e7e_4b08_a80e_a07c376576e5_mesh0
+      parentName: node_1de9965a_4e7e_4b08_a80e_a07c376576e5
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_1e06b719_5dba_44e3_a9c2_a407fb194c15
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_37170741_6333_4558_aad0_fc413c97ce6d
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_37170741_6333_4558_aad0_fc413c97ce6d_mesh0
+      parentName: node_37170741_6333_4558_aad0_fc413c97ce6d
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_581fc732_22e3_4f2c_b126_b5007260a3f3
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_581fc732_22e3_4f2c_b126_b5007260a3f3_mesh0
+      parentName: node_581fc732_22e3_4f2c_b126_b5007260a3f3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_61318e7e_712b_468d_bd39_19e89e19a5cc
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_61318e7e_712b_468d_bd39_19e89e19a5cc_mesh0
+      parentName: node_61318e7e_712b_468d_bd39_19e89e19a5cc
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_70f6736d_4305_4bdf_9b73_a68e75a94393
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_75a65a8b_c5db_4592_a9bd_5c5f199a7f2f
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_75a65a8b_c5db_4592_a9bd_5c5f199a7f2f_mesh0
+      parentName: node_75a65a8b_c5db_4592_a9bd_5c5f199a7f2f
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_7acf8973_ea4b_4b9a_a3e3_28d58ffbedd4
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_7acf8973_ea4b_4b9a_a3e3_28d58ffbedd4_mesh0
+      parentName: node_7acf8973_ea4b_4b9a_a3e3_28d58ffbedd4
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_81965db9_0ec8_489c_9124_649b9e91745c
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_8243474e_415a_4ff5_88aa_d430f205149c
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_8243474e_415a_4ff5_88aa_d430f205149c_mesh0
+      parentName: node_8243474e_415a_4ff5_88aa_d430f205149c
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_92f14600_a889_4e75_8c60_190a65b5e5a7
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_9b116067_980b_4e61_b82a_eadcbbfee7a7
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_9b116067_980b_4e61_b82a_eadcbbfee7a7_mesh0
+      parentName: node_9b116067_980b_4e61_b82a_eadcbbfee7a7
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_a892b280_f195_4c3f_a975_99d863fc7dc9
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_a892b280_f195_4c3f_a975_99d863fc7dc9_mesh0
+      parentName: node_a892b280_f195_4c3f_a975_99d863fc7dc9
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_ac45a61b_6e80_470b_b536_3890d9fb2b99
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_b3fb56ae_a74c_415f_bee0_90380285fc05
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_b499baae_80dd_4d0d_bb81_a748f20780b4
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_b7c53979_28e3_412e_baa6_43cca8cadd3a
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_b7c53979_28e3_412e_baa6_43cca8cadd3a_mesh0
+      parentName: node_b7c53979_28e3_412e_baa6_43cca8cadd3a
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_c255606d_bde8_4a0b_87f7_9288f8a823dc
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_d29d67c1_2dd2_4818_b159_b30ebd68584a
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_d67cdf45_64a8_40b1_81e0_a39ecee5d332
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_d685ea5c_4b1e_4115_9daa_f938a2281b87
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_d685ea5c_4b1e_4115_9daa_f938a2281b87_mesh0
+      parentName: node_d685ea5c_4b1e_4115_9daa_f938a2281b87
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_dde66481_5ac1_4150_bd91_55d23e4bf720
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_6e6059e5_488e_4fe1_b23e_751361825500
+      parentName: node_dde66481_5ac1_4150_bd91_55d23e4bf720
+      position: {x: -0, y: 1.0808129e-16, z: 0}
+      rotation: {x: 0.7071069, y: -0.70710665, z: -0.000000053385076, w: 0.000000053385076}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: node_0b1946d9_ef65_4f99_9bce_3dfad2e8673d
+      parentName: node_6e6059e5_488e_4fe1_b23e_751361825500
+      position: {x: -0.008925705, y: 0, z: -0.00030054234}
+      rotation: {x: -0.7056744, y: -0.044986423, z: -0.04498546, w: 0.7056743}
+      scale: {x: 1, y: 1.0000001, z: 1.0000002}
+    - name: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      parentName: node_0b1946d9_ef65_4f99_9bce_3dfad2e8673d
+      position: {x: -1.839362e-10, y: 0, z: -1.5273258e-10}
+      rotation: {x: 0.5000009, y: -0.49999914, z: -0.5000001, w: -0.49999988}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: node_1ccf5ce7_6809_4460_b7c5_c35a8b89bbe8
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: -0.0008305083, y: 0.0010508293, z: 0.0007096956}
+      rotation: {x: -0.15914355, y: 0.089438185, z: 0.98306334, w: 0.01614427}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.000003}
+    - name: node_832e8ab1_1ccc_45c8_b7fd_f2973c76f5fc
+      parentName: node_1ccf5ce7_6809_4460_b7c5_c35a8b89bbe8
+      position: {x: 7.4505804e-11, y: 0.0009530385, z: 0}
+      rotation: {x: 0.00000013224776, y: -0.00000013306268, z: 0.00000008381902, w: 1}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000004}
+    - name: node_be4b347e_3f0f_4451_ba09_8fa95b22b546
+      parentName: node_832e8ab1_1ccc_45c8_b7fd_f2973c76f5fc
+      position: {x: -7.4505804e-11, y: 0.0009531864, z: 1.4901161e-10}
+      rotation: {x: 0.0000001527369, y: -0.00000022928002, z: -0.00000014994296, w: 1}
+      scale: {x: 0.9999998, y: 1, z: 0.99999994}
+    - name: node_4eabe3a1_b097_4ac7_bd0d_59fc7786439f
+      parentName: node_be4b347e_3f0f_4451_ba09_8fa95b22b546
+      position: {x: 1.11758706e-10, y: 0.000399999, z: -1.4901161e-10}
+      rotation: {x: -0.00000032503158, y: 0.0000002083252, z: 0.00000008847564, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: node_604f7ab1_5659_4762_b94d_cc601334b75d
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: -0.0008955812, y: -0.0000000013178214, z: 0.0000000015832483}
+      rotation: {x: 0.008480929, y: 0.006868668, z: 0.79679775, w: 0.60414755}
+      scale: {x: 1.000015, y: 0.9999999, z: 1.0000173}
+    - name: node_49419ac0_772d_42fb_b5ad_d8f920b2467a
+      parentName: node_604f7ab1_5659_4762_b94d_cc601334b75d
+      position: {x: 0.0000000011920929, y: 0.0043035434, z: -0.000011473987}
+      rotation: {x: -0.7151756, y: 0.0000057552, z: 0.000006296929, w: 0.6989448}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000004}
+    - name: node_7466b651_dae9_4f09_9854_321f5640a6db
+      parentName: node_49419ac0_772d_42fb_b5ad_d8f920b2467a
+      position: {x: -7.4505804e-11, y: 0.00039999315, z: 3.259629e-10}
+      rotation: {x: 0.000000074505806, y: -0.0000000037252903, z: 0.0000000011641532, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: node_542926cd_4d85_49a9_bc82_bbc0df612997
+      parentName: node_604f7ab1_5659_4762_b94d_cc601334b75d
+      position: {x: -4.4703483e-10, y: -1.5366822e-10, z: 0}
+      rotation: {x: 0.0000000055921663, y: 0.038892798, z: -0.000000057785712, w: 0.9992434}
+      scale: {x: 1, y: 1.0000002, z: 1}
+    - name: node_e4e0d1df_1575_4036_afec_f8ef0ea214f6
+      parentName: node_542926cd_4d85_49a9_bc82_bbc0df612997
+      position: {x: -1.4901161e-10, y: 0.0021603769, z: 1.8626451e-11}
+      rotation: {x: 0.00000003073946, y: -0.019450571, z: -0.00000082530795, w: 0.9998108}
+      scale: {x: 0.9999999, y: 1, z: 0.9999998}
+    - name: node_ec25f12a_7ddd_4b6b_831f_93a6cfd8fccd
+      parentName: node_e4e0d1df_1575_4036_afec_f8ef0ea214f6
+      position: {x: -2.9802322e-10, y: 0.00039999932, z: -7.4505804e-11}
+      rotation: {x: -0.00000003166497, y: 0.0000007342314, z: 0.0000007431954, w: 1}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1}
+    - name: node_6780dd1c_4180_4b2c_8add_5b4e03177310
+      parentName: node_604f7ab1_5659_4762_b94d_cc601334b75d
+      position: {x: 0.000000001117587, y: 0.004320756, z: 6.7986544e-10}
+      rotation: {x: -0.016150353, y: -0.0028697944, z: -0.10001165, w: 0.99485105}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: node_30867b76_7fe8_4fe0_bd0a_6c391b8351a3
+      parentName: node_6780dd1c_4180_4b2c_8add_5b4e03177310
+      position: {x: 2.9802322e-10, y: 0.0036249696, z: 7.4505804e-11}
+      rotation: {x: -0.32914352, y: 0.15846382, z: 0.025857145, w: 0.93052953}
+      scale: {x: 0.9999999, y: 1.0000004, z: 1}
+    - name: node_a809a961_e2b1_40af_8204_c4f808cdda0c
+      parentName: node_30867b76_7fe8_4fe0_bd0a_6c391b8351a3
+      position: {x: 0.000000014156103, y: 0.0010268072, z: 0.00095155527}
+      rotation: {x: 0.7054346, y: 0.00048302108, z: 0.012557996, w: 0.70866364}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.99999994}
+    - name: node_f22480e9_a77d_43f8_84d8_50576a12cebf
+      parentName: node_a809a961_e2b1_40af_8204_c4f808cdda0c
+      position: {x: 2.9802322e-10, y: 0.0003999938, z: 5.820766e-13}
+      rotation: {x: -0.000000016880218, y: -0.0000000037834975, z: -0.0000000026206515, w: 1}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: node_59a2d65a_13e2_465f_8c0a_f90405f9f285
+      parentName: node_6780dd1c_4180_4b2c_8add_5b4e03177310
+      position: {x: -2.2351741e-10, y: 0.0000114741915, z: -0.000008605979}
+      rotation: {x: 0.000000044725088, y: 0.031080782, z: -0.0000002292161, w: 0.9995169}
+      scale: {x: 0.9999999, y: 1, z: 1.0000001}
+    - name: node_02f854c7_9314_44e0_8d30_aafcfbb907b5
+      parentName: node_59a2d65a_13e2_465f_8c0a_f90405f9f285
+      position: {x: -0, y: 0.0003999999, z: -2.7939677e-11}
+      rotation: {x: 0.000000013038518, y: 0.0000000025611373, z: -0.000000013038517, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: node_cf67d75c_b256_4c62_b305_50729e6bf477
+      parentName: node_6780dd1c_4180_4b2c_8add_5b4e03177310
+      position: {x: -5.9604643e-10, y: 6.891787e-10, z: -9.3132255e-12}
+      rotation: {x: 0.000000033592507, y: 0.062131405, z: -0.00000004852252, w: 0.998068}
+      scale: {x: 0.99999976, y: 1.0000002, z: 1.0000001}
+    - name: node_9342d9a1_bfb8_413c_a345_2e263e592ea2
+      parentName: node_cf67d75c_b256_4c62_b305_50729e6bf477
+      position: {x: -1.4901161e-10, y: 0.001812486, z: 2.7939677e-11}
+      rotation: {x: -0.000000013063753, y: 0.062131114, z: -0.00000018289259, w: 0.998068}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: node_539a0930_0dc2_4578_a05a_ea33c7fbea30
+      parentName: node_9342d9a1_bfb8_413c_a345_2e263e592ea2
+      position: {x: -1.4901161e-10, y: 0.00040000016, z: 3.7252902e-11}
+      rotation: {x: 0.00000004470349, y: -0.00000040442688, z: 0.00000018812719, w: 1}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.9999999}
+    - name: node_8e8824f0_c725_4d12_9a09_b82285473404
+      parentName: node_604f7ab1_5659_4762_b94d_cc601334b75d
+      position: {x: 0.0000000010430813, y: 0.0043207565, z: 6.891787e-10}
+      rotation: {x: 0.99993193, y: -0.00000036510892, z: -0.011670639, w: -0.00000043729864}
+      scale: {x: 0.9999999, y: 1.0000002, z: 1.0000001}
+    - name: node_991b3ba0_2c05_4b95_932f_af2b4fbc8f4b
+      parentName: node_8e8824f0_c725_4d12_9a09_b82285473404
+      position: {x: -2.2351741e-10, y: 0.00039999952, z: 3.7252902e-11}
+      rotation: {x: -0.00000020768495, y: -0.00000005913899, z: -0.00000020302835, w: 1}
+      scale: {x: 0.9999998, y: 0.9999999, z: 1}
+    - name: node_ebe850a7_5a62_4ca7_9bf6_d8919fb851e7
+      parentName: node_604f7ab1_5659_4762_b94d_cc601334b75d
+      position: {x: 9.685754e-10, y: 0.0043207565, z: 6.705522e-10}
+      rotation: {x: 0.6927641, y: 0.000011683595, z: -0.00000027474798, w: 0.7211643}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000002}
+    - name: node_8405792a_f191_4f19_a3e4_0a0f4ce06cbd
+      parentName: node_ebe850a7_5a62_4ca7_9bf6_d8919fb851e7
+      position: {x: -2.2351741e-10, y: 0.0003999931, z: 2.7474015e-10}
+      rotation: {x: 0.000000026077036, y: -0.000007711352, z: 0.000000002095476, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.99999994}
+    - name: node_6d82d644_827c_44ff_94ef_0fff9c7dd044
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: 0.0006984175, y: 0.0005310586, z: -0.0013493728}
+      rotation: {x: 0.99153805, y: 0.02497449, z: 0.12660839, w: 0.014104736}
+      scale: {x: 1.0000015, y: 1.0000001, z: 1.0000012}
+    - name: node_ab29ad21_e958_4fca_bb30_76b11f08a084
+      parentName: node_6d82d644_827c_44ff_94ef_0fff9c7dd044
+      position: {x: -1.11758706e-10, y: 0.00095454924, z: 0}
+      rotation: {x: -0.0000002793968, y: -0.00000016059496, z: 0.00000028871005, w: 1}
+      scale: {x: 0.9999997, y: 0.99999994, z: 0.99999994}
+    - name: node_4882e570_6d9d_4802_a272_c422ac09480f
+      parentName: node_ab29ad21_e958_4fca_bb30_76b11f08a084
+      position: {x: 0.0000000013411044, y: 0.0009548282, z: -0.0000000038743018}
+      rotation: {x: 0.000000117346644, y: 0.00000026449555, z: -0.0000004977919, w: 1}
+      scale: {x: 1.0000002, y: 0.9999998, z: 1.0000002}
+    - name: node_53bf02b7_2e83_40ce_8334_884483945e99
+      parentName: node_4882e570_6d9d_4802_a272_c422ac09480f
+      position: {x: -1.4901161e-10, y: 0.00040000014, z: 0}
+      rotation: {x: -7.75466e-26, y: -0.000000018451832, z: 0.0000000032596295, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.99999994}
+    - name: node_7f163239_b96e_436e_bd09_60964ccebbf8
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: -0.00069842377, y: 0.0005310628, z: -0.001349369}
+      rotation: {x: 0.9915377, y: -0.024973731, z: -0.12661107, w: 0.014105327}
+      scale: {x: 1.0000017, y: 1.0000001, z: 1.0000013}
+    - name: node_e9383089_f95e_45f2_83a5_fa012817e4ab
+      parentName: node_7f163239_b96e_436e_bd09_60964ccebbf8
+      position: {x: -0, y: 0.00095454697, z: 7.4505804e-11}
+      rotation: {x: 0.00000027380878, y: -0.000000170432, z: 0.00000008894129, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: node_42005e6c_3ef4_4951_97f7_f6f08bdfde92
+      parentName: node_e9383089_f95e_45f2_83a5_fa012817e4ab
+      position: {x: 1.4901161e-10, y: 0.0009548349, z: 1.4901161e-10}
+      rotation: {x: -0.00000063702464, y: 0.00000043702306, z: -0.0000005271286, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000001}
+    - name: node_a5784edd_ac59_4303_9e71_ebcded713404
+      parentName: node_42005e6c_3ef4_4951_97f7_f6f08bdfde92
+      position: {x: 1.4901161e-10, y: 0.00040000153, z: 0}
+      rotation: {x: 0.00000034831464, y: -0.00000039144652, z: 0.0000003259629, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: node_85cbbfbe_2def_44f3_9092_e691fba2080a
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: 0.0008955809, y: 0.0000000041676684, z: -8.9406965e-10}
+      rotation: {x: 0.000000033850633, y: 0.019550893, z: 0.9996428, w: -0.018222734}
+      scale: {x: 1.0000007, y: 1.0000001, z: 1.0000013}
+    - name: node_5cb5a683_c42c_4c56_863c_0b1486ed5f6e
+      parentName: node_85cbbfbe_2def_44f3_9092_e691fba2080a
+      position: {x: -7.4505804e-11, y: -0.000007831815, z: 0.00001567196}
+      rotation: {x: -0.7071063, y: 0.00000020505435, z: -0.0000009002296, w: 0.70710725}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.9999999}
+    - name: node_fe58b471_2000_41e4_94a7_8ff8d9905aa1
+      parentName: node_5cb5a683_c42c_4c56_863c_0b1486ed5f6e
+      position: {x: -7.4505804e-11, y: 0.00039999947, z: 1.3969838e-10}
+      rotation: {x: -0.00000001676381, y: -0.0000000027939682, z: 5.820766e-11, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: node_b3a5b5a2_fb86_4804_9ec3_afb26c16dd47
+      parentName: node_85cbbfbe_2def_44f3_9092_e691fba2080a
+      position: {x: -0.00003641136, y: 0.0000000025564804, z: 0.00003917992}
+      rotation: {x: 0.70710737, y: -0.00000084367736, z: -0.000000019262558, w: 0.70710623}
+      scale: {x: 1.0000001, y: 1, z: 0.9999997}
+    - name: node_3b048848_73df_4dd9_b498_89ef07bd2713
+      parentName: node_b3a5b5a2_fb86_4804_9ec3_afb26c16dd47
+      position: {x: -7.4505804e-11, y: 0.00039999973, z: 7.334165e-10}
+      rotation: {x: -0.000000011175871, y: -0.0000000027939682, z: -0.0000000011059456, w: 1}
+      scale: {x: 0.9999999, y: 1.0000001, z: 0.99999994}
+    - name: node_b9054bdc_53df_41ea_887a_7fc8608c74cf
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: -0.0017957742, y: 0.0006244333, z: -0.00020890054}
+      rotation: {x: 0.70695335, y: -0.055660423, z: -0.70427555, w: 0.03338894}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1.0000042}
+    - name: node_35198174_9439_4615_b8ae_3ad8f8161c84
+      parentName: node_b9054bdc_53df_41ea_887a_7fc8608c74cf
+      position: {x: -1.8626451e-11, y: 0.0012575287, z: -1.4901161e-10}
+      rotation: {x: 0.00000069197273, y: -0.00000041205845, z: -0.000000042491596, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: node_39ae32ef_754e_4b48_a529_9dfa5d5ce52d
+      parentName: node_35198174_9439_4615_b8ae_3ad8f8161c84
+      position: {x: -0, y: 0.0011896604, z: 1.4901161e-10}
+      rotation: {x: 0.00000055041164, y: -0.00000072712646, z: 0.000000003259629, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_80f02c86_b8f4_4ade_a999_78869665599e
+      parentName: node_39ae32ef_754e_4b48_a529_9dfa5d5ce52d
+      position: {x: -1.8626451e-11, y: 0.0004000001, z: 0}
+      rotation: {x: -0.0000011185184, y: 0.0000011171978, z: 0.000000021187589, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: node_ce921025_0325_4fef_b294_f97ab583ec73
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: 0.0008955812, y: 0.0000000011618249, z: -7.264316e-10}
+      rotation: {x: -0.038835865, y: 0.037645597, z: 0.99781585, w: -0.03792293}
+      scale: {x: 1.0000151, y: 1.0000001, z: 1.0000175}
+    - name: node_237fd33f_e9c8_41f0_8a2c_a5dfab847cc0
+      parentName: node_ce921025_0325_4fef_b294_f97ab583ec73
+      position: {x: 0.0000000020116566, y: 0.0043207537, z: 1.9557773e-10}
+      rotation: {x: 0.99993193, y: -0.0000013412164, z: 0.01167005, w: -0.00000041738414}
+      scale: {x: 0.99999964, y: 1, z: 0.9999999}
+    - name: node_fb9f7dea_b7ab_45c9_bae7_150f32211317
+      parentName: node_237fd33f_e9c8_41f0_8a2c_a5dfab847cc0
+      position: {x: 1.4901161e-10, y: 0.0003999998, z: -9.3132255e-12}
+      rotation: {x: -0.00000020302832, y: 0.00000004225877, z: -0.00000066123914, w: 1}
+      scale: {x: 0.9999998, y: 1, z: 1}
+    - name: node_25c78edd_9250_49eb_a436_817872d8545e
+      parentName: node_ce921025_0325_4fef_b294_f97ab583ec73
+      position: {x: 0.0000000018626451, y: 0.0043207533, z: 1.7695129e-10}
+      rotation: {x: -0.028682616, y: -0.00000009718858, z: -0.00000063915047, w: 0.9995886}
+      scale: {x: 0.9999999, y: 0.9999996, z: 0.9999999}
+    - name: node_1ba9f04e_fd62_4fb9_8c77_3564f5ad84bf
+      parentName: node_25c78edd_9250_49eb_a436_817872d8545e
+      position: {x: 2.9802322e-10, y: 0.0036249708, z: -2.2351741e-10}
+      rotation: {x: 0.048884515, y: -0.1237704, z: -0.04089178, w: 0.99026215}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: node_efa44ca9_ce3f_43b5_b547_408d7479517a
+      parentName: node_1ba9f04e_fd62_4fb9_8c77_3564f5ad84bf
+      position: {x: -0.000000015348196, y: 0.001026807, z: 0.00095155434}
+      rotation: {x: 0.7071075, y: -0.0000057607613, z: 0.0000054276443, w: 0.7071061}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: node_85857453_1c9a_4ceb_adad_6c94077b9e0f
+      parentName: node_efa44ca9_ce3f_43b5_b547_408d7479517a
+      position: {x: -2.9802322e-10, y: 0.00039999335, z: -5.820766e-13}
+      rotation: {x: -0.000000015483236, y: -0.00000011002703, z: -0.00000003484859, w: 1}
+      scale: {x: 1, y: 1.0000002, z: 1}
+    - name: node_3c2eb997_4da1_4f6d_9349_b2beb212f5e0
+      parentName: node_25c78edd_9250_49eb_a436_817872d8545e
+      position: {x: -7.4505804e-11, y: 0.000011473745, z: -0.00000860597}
+      rotation: {x: -0.0000000540428, y: -0.03108041, z: -0.000000027953178, w: 0.9995169}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1.0000002}
+    - name: node_dd7db30f_37d0_4f37_ab28_736c7c35dda0
+      parentName: node_3c2eb997_4da1_4f6d_9349_b2beb212f5e0
+      position: {x: -1.4901161e-10, y: 0.00039999958, z: -2.3283063e-11}
+      rotation: {x: -0.000000029802322, y: 0.000000020256266, z: 0.000000044703484, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: node_9b183c6f_464b_4aa9_a424_65435a6b65b9
+      parentName: node_25c78edd_9250_49eb_a436_817872d8545e
+      position: {x: -2.9802322e-10, y: -6.1467287e-10, z: 3.7252902e-11}
+      rotation: {x: -0.000000065318766, y: -0.06213138, z: -0.00000005225501, w: 0.998068}
+      scale: {x: 1, y: 1.0000004, z: 1}
+    - name: node_322daac6_fcd1_40fd_956f_e87b9ec86d08
+      parentName: node_9b183c6f_464b_4aa9_a424_65435a6b65b9
+      position: {x: -5.9604643e-10, y: 0.0018124848, z: 2.0954757e-10}
+      rotation: {x: 0.000000072783806, y: -0.0621312, z: 0.00000011757385, w: 0.998068}
+      scale: {x: 0.9999994, y: 0.9999998, z: 0.9999995}
+    - name: node_f8c23245_c327_40b4_bcf8_181d4f8e30dd
+      parentName: node_322daac6_fcd1_40fd_956f_e87b9ec86d08
+      position: {x: -0, y: 0.00040000016, z: -3.7252902e-11}
+      rotation: {x: -0.000000009313226, y: 0.00000058556907, z: 0.000000007450581, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: node_8235ae90_5990_47f1_ae75_478f278ea57b
+      parentName: node_ce921025_0325_4fef_b294_f97ab583ec73
+      position: {x: -7.45058e-10, y: 3.1664968e-10, z: -3.7252902e-11}
+      rotation: {x: 0.000000068970046, y: -0.038891092, z: -0.00000013048387, w: 0.99924344}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: node_94244208_704f_4364_92ae_868efabddd53
+      parentName: node_8235ae90_5990_47f1_ae75_478f278ea57b
+      position: {x: 0.0000000016391277, y: 0.002160377, z: -3.7252902e-11}
+      rotation: {x: 0.00000003353396, y: 0.01944938, z: -0.00000008010891, w: 0.9998109}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1}
+    - name: node_d4a2924e_b960_4ec4_944b_86675df7cc02
+      parentName: node_94244208_704f_4364_92ae_868efabddd53
+      position: {x: -2.9802322e-10, y: 0.0004000003, z: 2.7939677e-11}
+      rotation: {x: -9.3132246e-10, y: -0.000000028754577, z: -0.0000000037252896, w: 1}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: node_98f0f2f1_2279_40f8_8368_c49e74461f0b
+      parentName: node_ce921025_0325_4fef_b294_f97ab583ec73
+      position: {x: 0.0000000020116566, y: 0.0043207537, z: 1.5832484e-10}
+      rotation: {x: 0.69276416, y: -0.0000070166634, z: 0.0000043433533, w: 0.7211642}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: node_5f65f59e_84b1_4e17_9c2a_7213ee8330be
+      parentName: node_98f0f2f1_2279_40f8_8368_c49e74461f0b
+      position: {x: 7.4505804e-11, y: 0.00039999306, z: 7.916242e-11}
+      rotation: {x: 0.00000007264316, y: 0.0000038761646, z: 0.000000002561137, w: 1}
+      scale: {x: 0.9999999, y: 1, z: 1.0000001}
+    - name: node_fdf9d2cc_9d54_4233_9d43_5ea2dddef595
+      parentName: node_ce921025_0325_4fef_b294_f97ab583ec73
+      position: {x: 0.00000000230968, y: 0.0043035406, z: -0.00001147435}
+      rotation: {x: -0.7151755, y: -0.0000050537888, z: -0.0000062147287, w: 0.6989449}
+      scale: {x: 0.99999994, y: 1.0000002, z: 0.99999994}
+    - name: node_776463c8_feff_4a95_893f_92215699165b
+      parentName: node_fdf9d2cc_9d54_4233_9d43_5ea2dddef595
+      position: {x: -0, y: 0.0003999931, z: -1.11758706e-10}
+      rotation: {x: -0.000000040978193, y: -0.000000011175872, z: -0.00000009126963, w: 1}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: node_db6967a7_5245_4630_9271_3f0f24889e14
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: -0.0008955811, y: -0.0000000025425106, z: 0.0000000014714896}
+      rotation: {x: -0.00000012328557, y: 0.01955081, z: 0.99964285, w: 0.018220114}
+      scale: {x: 1.0000006, y: 1.0000002, z: 1.0000014}
+    - name: node_8991dea2_87ed_4692_bd2b_8ed754e7d6b8
+      parentName: node_db6967a7_5245_4630_9271_3f0f24889e14
+      position: {x: 0.000036409645, y: -7.4505804e-11, z: 0.00003918018}
+      rotation: {x: 0.70710737, y: -0.00000051185333, z: -0.0000010040326, w: 0.70710623}
+      scale: {x: 0.99999994, y: 1.0000004, z: 1}
+    - name: node_62a28079_f890_4d33_a349_4bf1ba1e7843
+      parentName: node_8991dea2_87ed_4692_bd2b_8ed754e7d6b8
+      position: {x: -0, y: 0.0003999996, z: 7.8929585e-10}
+      rotation: {x: 0.0000000055879354, y: 0.0000000027939682, z: -0.0000000012223609, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: node_b1773291_3d62_4133_b68b_102e3a99d1a3
+      parentName: node_db6967a7_5245_4630_9271_3f0f24889e14
+      position: {x: 2.2351741e-10, y: -0.000007835575, z: 0.000015672258}
+      rotation: {x: -0.7071063, y: 0.0000009902036, z: -0.00000036384571, w: 0.70710725}
+      scale: {x: 0.99999994, y: 1.0000002, z: 0.9999999}
+    - name: node_cb02247a_0523_4c9b_bfa7_4ce2feaf7ec2
+      parentName: node_b1773291_3d62_4133_b68b_102e3a99d1a3
+      position: {x: -7.4505804e-11, y: 0.00039999938, z: 7.45058e-10}
+      rotation: {x: -0.0000000018626451, y: 0, z: -2.3283063e-10, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: node_de22a049_bd90_449b_a56f_c92508a1c2b0
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: -0.000000001373899, y: 0.0009827339, z: -0.0000006417185}
+      rotation: {x: -0.0135230245, y: 0.0000020400626, z: 0.000000711504, w: 0.99990857}
+      scale: {x: 1, y: 1, z: 1.0000002}
+    - name: node_2d13d296_b7f6_49ed_a277_7ec80fc781f0
+      parentName: node_de22a049_bd90_449b_a56f_c92508a1c2b0
+      position: {x: 3.4400215e-11, y: 0.0008062743, z: -0.0000007502362}
+      rotation: {x: -0.11552179, y: -0.000000076725286, z: -0.00000045912378, w: 0.99330497}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: node_e3b4e83f_58f6_4d09_ad55_de2ecbaf9ce8
+      parentName: node_2d13d296_b7f6_49ed_a277_7ec80fc781f0
+      position: {x: -1.3075321e-10, y: 0.0009680085, z: -0.0000013707205}
+      rotation: {x: -0.045609817, y: -0.041916538, z: -0.5193233, w: 0.85232985}
+      scale: {x: 0.99999994, y: 1.0000001, z: 0.99999994}
+    - name: node_066ed737_c886_4196_8732_d99651f12b7a
+      parentName: node_e3b4e83f_58f6_4d09_ad55_de2ecbaf9ce8
+      position: {x: 0.000670323, y: 0.0014605119, z: -0.000039562692}
+      rotation: {x: 0.0000002719462, y: -0.00000038139197, z: 0.00000037253028, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: node_071ce64b_d7cd_4577_b630_0070444343d2
+      parentName: node_066ed737_c886_4196_8732_d99651f12b7a
+      position: {x: 0.000000005662441, y: -0.00000017673548, z: -0.000000005972106}
+      rotation: {x: -0.00000021606687, y: 0.0000000330771, z: -0.0000005201723, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: node_dd09fa17_32ae_433c_a314_ed0daaa8e220
+      parentName: node_071ce64b_d7cd_4577_b630_0070444343d2
+      position: {x: -7.4505804e-11, y: 0.0004000013, z: -1.9557773e-10}
+      rotation: {x: -0.000000007450581, y: -9.947598e-14, z: 4.5474735e-13, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_74295c66_4498_4a0b_a3ee_38db62ff7b5a
+      parentName: node_e3b4e83f_58f6_4d09_ad55_de2ecbaf9ce8
+      position: {x: 0.000001144614, y: 0.0018041802, z: 0.000008401554}
+      rotation: {x: 0.18979888, y: 0.00006469148, z: -0.0000039250986, w: 0.981823}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: node_1496b932_064a_4ab5_aa93_0b40f594bb19
+      parentName: node_74295c66_4498_4a0b_a3ee_38db62ff7b5a
+      position: {x: 0.00028676612, y: -0.00033612913, z: 0.000083344086}
+      rotation: {x: -0.12885496, y: 0.9858359, z: -0.06490814, w: -0.08550455}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.9999999}
+    - name: node_0e6e511d_1baa_4a70_a018_433b638a74eb
+      parentName: node_1496b932_064a_4ab5_aa93_0b40f594bb19
+      position: {x: -1.7695129e-10, y: 0.0007648386, z: -1.891749e-10}
+      rotation: {x: 0.053012732, y: 0.09497957, z: 0.49541554, w: 0.861819}
+      scale: {x: 0.9999999, y: 1.0000002, z: 0.99999994}
+    - name: node_06aa4245_3bd5_4a75_b0c7_0ab2b1fd7f31
+      parentName: node_0e6e511d_1baa_4a70_a018_433b638a74eb
+      position: {x: 0.00000000461936, y: 0.0022528425, z: -8.381903e-11}
+      rotation: {x: -0.01648506, y: 0.000000016166219, z: 0.99986416, w: -0.00000007520059}
+      scale: {x: 0.9999998, y: 0.9999999, z: 1.0000001}
+    - name: node_a8b29622_dc0e_4d41_946c_f690f0a01d4a
+      parentName: node_06aa4245_3bd5_4a75_b0c7_0ab2b1fd7f31
+      position: {x: -4.4703483e-10, y: 0.00040000005, z: 5.5879353e-11}
+      rotation: {x: -0.000000031664968, y: -0.0000000055879354, z: -0.00000008940696, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: node_2a75d318_8ab2_45de_a9ef_6568e4f55905
+      parentName: node_0e6e511d_1baa_4a70_a018_433b638a74eb
+      position: {x: 0.0000000040233132, y: 0.0013436353, z: -0.000020175225}
+      rotation: {x: -0.706414, y: -0.041558005, z: -0.04271875, w: 0.7052853}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: node_29a3b500_aebf_4222_86f9_720c6c8c056d
+      parentName: node_2a75d318_8ab2_45de_a9ef_6568e4f55905
+      position: {x: -1.4901161e-10, y: 0.00039999984, z: 8.1956386e-10}
+      rotation: {x: -0.000000029802322, y: 0.000000052154064, z: 0.0000000055879354, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_968ed378_3754_4285_9581_c6865758635e
+      parentName: node_0e6e511d_1baa_4a70_a018_433b638a74eb
+      position: {x: 0.000000004172325, y: 0.002252844, z: 1.094304e-10}
+      rotation: {x: 0.6165451, y: -0.0000007248237, z: -0.0000002626043, w: 0.7873196}
+      scale: {x: 1.0000002, y: 1.0000001, z: 0.9999999}
+    - name: node_e30d4140_22d4_46e0_ac01_f8bd38dc1d6d
+      parentName: node_968ed378_3754_4285_9581_c6865758635e
+      position: {x: 0.000000001490116, y: 0.00040000014, z: -5.9604643e-10}
+      rotation: {x: 0.000000018626451, y: 0.000000007450581, z: 0.000000035390258, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_b2c3e943_f186_42e6_8adf_8f16212e168c
+      parentName: node_0e6e511d_1baa_4a70_a018_433b638a74eb
+      position: {x: 0.0000000023841857, y: 0.0022528458, z: -2.0954757e-11}
+      rotation: {x: -0.029660888, y: -0.021700762, z: -0.10609931, w: 0.9936762}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_49cc5c5a_082b_4174_b616_0efd014d965e
+      parentName: node_b2c3e943_f186_42e6_8adf_8f16212e168c
+      position: {x: -4.4703483e-10, y: -5.2154064e-10, z: -3.352761e-10}
+      rotation: {x: 0.00000002096266, y: 0.21135552, z: -0.00000015245568, w: 0.97740924}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: node_75395872_760a_4ce0_9763_f2a8bba9aabe
+      parentName: node_49cc5c5a_082b_4174_b616_0efd014d965e
+      position: {x: 0.0000000016391277, y: 0.001126696, z: -3.72529e-10}
+      rotation: {x: -0.00000020009816, y: 0.21135592, z: 0.00000042687608, w: 0.9774092}
+      scale: {x: 0.99999976, y: 0.9999999, z: 0.9999998}
+    - name: node_a90472fe_f60b_4f22_8d86_e5249fb833bb
+      parentName: node_75395872_760a_4ce0_9763_f2a8bba9aabe
+      position: {x: 5.9604643e-10, y: 0.0003999996, z: 1.4901161e-10}
+      rotation: {x: 0.00000018253922, y: 0.0000005476177, z: -0.00000030547383, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1.0000001}
+    - name: node_bb7c0153_7d55_4ccf_afe5_0bc948ca084b
+      parentName: node_b2c3e943_f186_42e6_8adf_8f16212e168c
+      position: {x: -4.4703483e-10, y: 0.00008070118, z: -0.000060525723}
+      rotation: {x: -0.000000052260685, y: 0.0638448, z: -1.889105e-15, w: 0.99795985}
+      scale: {x: 1, y: 1.0000002, z: 0.99999994}
+    - name: node_cd3bfddb_40ef_4ab3_887d_20d85cb7f0df
+      parentName: node_bb7c0153_7d55_4ccf_afe5_0bc948ca084b
+      position: {x: -2.9802322e-10, y: 0.00039999952, z: -2.2351741e-10}
+      rotation: {x: 0.0000000037252899, y: -0.00000024586916, z: 0.00000009685754, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: node_bcab4d71_296b_4d2b_b9df_e2e4f6cef164
+      parentName: node_b2c3e943_f186_42e6_8adf_8f16212e168c
+      position: {x: -0.0000000011920929, y: 0.0022533888, z: 5.9604643e-10}
+      rotation: {x: 0.115263306, y: -0.36154258, z: 0.024778541, w: 0.92487156}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: node_2a6a9999_b95b_420f_b0ec_8c2e97d2a4b0
+      parentName: node_bcab4d71_296b_4d2b_b9df_e2e4f6cef164
+      position: {x: -0.00024944617, y: 0.00082015217, z: -0.000006929338}
+      rotation: {x: -0.25545943, y: -0.04573003, z: 0.2707188, w: 0.92701703}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.9999997}
+    - name: node_f64ada31_7ccf_4ad8_8d22_9c1c0529df2c
+      parentName: node_2a6a9999_b95b_420f_b0ec_8c2e97d2a4b0
+      position: {x: -5.9604643e-10, y: 0.0003590548, z: 0}
+      rotation: {x: -0.040219467, y: -0.0021472117, z: 0.004392638, w: 0.9991789}
+      scale: {x: 1, y: 1.0000001, z: 0.9999999}
+    - name: node_b12ea3d5_a3b8_486c_88ec_16fd2bbfe37c
+      parentName: node_f64ada31_7ccf_4ad8_8d22_9c1c0529df2c
+      position: {x: -7.45058e-10, y: 0.0002207576, z: -5.9604643e-10}
+      rotation: {x: -0.038366266, y: 0.0000023248135, z: 0.00000011477093, w: 0.9992638}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1.0000002}
+    - name: node_a9ec6291_4f98_42a2_865a_fb55379e169a
+      parentName: node_b12ea3d5_a3b8_486c_88ec_16fd2bbfe37c
+      position: {x: -5.9604643e-10, y: 0.00039999944, z: 2.9802322e-10}
+      rotation: {x: 0.0000002756715, y: -0.0000011809171, z: 0.00000072270643, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: node_5dbdf3ef_0de4_4882_a33f_e9626e7de0d5
+      parentName: node_bcab4d71_296b_4d2b_b9df_e2e4f6cef164
+      position: {x: 0.00008662641, y: 0.0008224136, z: -0.000027227998}
+      rotation: {x: -0.044946767, y: -0.08596991, z: -0.030649759, w: 0.99481136}
+      scale: {x: 0.9999996, y: 0.9999999, z: 0.9999999}
+    - name: node_df953bab_eb69_4658_85cc_36274508e123
+      parentName: node_5dbdf3ef_0de4_4882_a33f_e9626e7de0d5
+      position: {x: -0, y: 0.00032387732, z: -5.9604643e-10}
+      rotation: {x: 0.039905105, y: 0.0000020712603, z: -0.0000007580961, w: 0.99920344}
+      scale: {x: 0.99999994, y: 0.9999997, z: 0.9999999}
+    - name: node_4dc8c2c5_4b1d_4e4b_853c_df3eddc7d78d
+      parentName: node_df953bab_eb69_4658_85cc_36274508e123
+      position: {x: 1.4901161e-10, y: 0.0002291987, z: 0}
+      rotation: {x: -0.041280776, y: -0.0000018182226, z: 0.00000039580542, w: 0.99914765}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_0ad2f20b_d0b0_489f_8390_fb9deec58853
+      parentName: node_4dc8c2c5_4b1d_4e4b_853c_df3eddc7d78d
+      position: {x: -2.9802322e-10, y: 0.0004000011, z: -2.9802322e-10}
+      rotation: {x: 0.0000003129244, y: -0.0000000409782, z: -0.00000032223764, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: node_689760eb_53c5_4852_903e_f61897419478
+      parentName: node_bcab4d71_296b_4d2b_b9df_e2e4f6cef164
+      position: {x: 0.00024872852, y: 0.00076926965, z: 0.000029804409}
+      rotation: {x: -0.048065886, y: -0.21579127, z: -0.019784126, w: 0.97505504}
+      scale: {x: 0.99999964, y: 0.9999997, z: 0.9999996}
+    - name: node_3b9bc806_4be1_477e_ab15_b0e437f00fa1
+      parentName: node_689760eb_53c5_4852_903e_f61897419478
+      position: {x: 5.2154064e-10, y: 0.00025043084, z: 2.9802322e-10}
+      rotation: {x: 0.039704558, y: -0, z: -0.0000034142265, w: 0.9992115}
+      scale: {x: 0.99999994, y: 0.99999964, z: 0.9999999}
+    - name: node_a66e6ffc_8b08_4480_913c_af2bc52802d4
+      parentName: node_3b9bc806_4be1_477e_ab15_b0e437f00fa1
+      position: {x: 2.2351741e-10, y: 0.00015433296, z: -8.9406965e-10}
+      rotation: {x: -0.04071126, y: 0.0000027210247, z: 0.0000021725843, w: 0.99917096}
+      scale: {x: 1.0000002, y: 1, z: 1}
+    - name: node_4c44d890_9087_4b99_a251_3252142da54f
+      parentName: node_a66e6ffc_8b08_4480_913c_af2bc52802d4
+      position: {x: 2.2351741e-10, y: 0.000400002, z: -5.9604643e-10}
+      rotation: {x: 0.0000018477441, y: -0.0000019455329, z: -0.000000011175872, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: node_bd2d3260_7109_490d_9b29_6420302eb89e
+      parentName: node_bcab4d71_296b_4d2b_b9df_e2e4f6cef164
+      position: {x: -0.00023162602, y: 0.00014396697, z: 0.000072669085}
+      rotation: {x: -0.05975906, y: 0.5050246, z: 0.09926234, w: 0.855293}
+      scale: {x: 0.9999997, y: 0.9999998, z: 0.99999976}
+    - name: node_464d92e8_cef8_4ca4_9508_1e23844a7c5e
+      parentName: node_bd2d3260_7109_490d_9b29_6420302eb89e
+      position: {x: -5.9604643e-10, y: 0.00042727968, z: -0.0000000010430813}
+      rotation: {x: 0.013595164, y: -0.000002205576, z: 0.0000009947445, w: 0.9999076}
+      scale: {x: 1.0000002, y: 0.99999994, z: 0.9999999}
+    - name: node_f6873137_2586_4829_b1fc_bbff0c602f6f
+      parentName: node_464d92e8_cef8_4ca4_9508_1e23844a7c5e
+      position: {x: -2.9802322e-10, y: 0.00025711846, z: 5.2154064e-10}
+      rotation: {x: -0.03585714, y: -0.051021494, z: -0.004960814, w: 0.99804133}
+      scale: {x: 0.99999994, y: 1, z: 0.99999976}
+    - name: node_8f0356dc_b927_4506_a883_e6169db688d3
+      parentName: node_f6873137_2586_4829_b1fc_bbff0c602f6f
+      position: {x: 5.9604643e-10, y: 0.00040000014, z: 3.72529e-10}
+      rotation: {x: -0.00000014901161, y: -0.00000033713877, z: 0.00000008009374, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: node_d0c1494a_4883_4b88_80e6_1047f9a8eb12
+      parentName: node_bcab4d71_296b_4d2b_b9df_e2e4f6cef164
+      position: {x: -0.00007319078, y: 0.00082357315, z: -0.000038344264}
+      rotation: {x: -0.0025604349, y: -0.013853554, z: -0.021255832, w: 0.9996748}
+      scale: {x: 1, y: 1.0000001, z: 0.9999999}
+    - name: node_cf467419_6959_4a02_acf9_a80de8a0c8b8
+      parentName: node_d0c1494a_4883_4b88_80e6_1047f9a8eb12
+      position: {x: 1.4901161e-10, y: 0.00040659457, z: 8.9406965e-10}
+      rotation: {x: 0.040149115, y: -0.024348794, z: -0.0051281992, w: 0.9988839}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: node_ef878991_95f7_4767_a566_dc018cfff1ee
+      parentName: node_cf467419_6959_4a02_acf9_a80de8a0c8b8
+      position: {x: -2.9802322e-10, y: 0.00024465073, z: 0}
+      rotation: {x: -0.007242942, y: 0.0000016079708, z: -0.0000009052693, w: 0.9999738}
+      scale: {x: 1.0000001, y: 0.9999999, z: 0.99999964}
+    - name: node_f50e4907_6675_4dc6_8a49_8ff1a95aaf0b
+      parentName: node_ef878991_95f7_4767_a566_dc018cfff1ee
+      position: {x: 1.4901161e-10, y: 0.00039999845, z: -8.9406965e-10}
+      rotation: {x: 0.0000010542573, y: -0.0000016678825, z: 0.0000010496007, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: node_d71f648a_7457_4a7d_b8a4_7a89d0ce6b77
+      parentName: node_0e6e511d_1baa_4a70_a018_433b638a74eb
+      position: {x: 0.0000000035017729, y: -0.000000003762543, z: 3.6146958e-10}
+      rotation: {x: -0.000000046380293, y: -0.10968169, z: -0.00000019489094, w: 0.99396676}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: node_c5299905_c6a0_4980_a006_9e4badcd5e27
+      parentName: node_d71f648a_7457_4a7d_b8a4_7a89d0ce6b77
+      position: {x: -0.0000000027567149, y: 0.00056321727, z: 2.0489097e-10}
+      rotation: {x: 0.89817625, y: -0.41632378, z: 0.114650145, w: -0.08251855}
+      scale: {x: 1.0000004, y: 1.0000005, z: 1.0000002}
+    - name: node_9aff32c4_df10_4d16_8b22_2f483be6a8ab
+      parentName: node_c5299905_c6a0_4980_a006_9e4badcd5e27
+      position: {x: 6.658956e-10, y: 0.00039999923, z: -7.4505804e-11}
+      rotation: {x: -0.000000018626451, y: -0.000000007450582, z: 0.000000022351744, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: node_e0abd9c4_6207_4d57_ba8c_9457224db1be
+      parentName: node_d71f648a_7457_4a7d_b8a4_7a89d0ce6b77
+      position: {x: -0.0000000010430813, y: 0.0011264278, z: -2.6077032e-10}
+      rotation: {x: -0.000000042905594, y: 0.054923788, z: -0.00000023877897, w: 0.9984906}
+      scale: {x: 1, y: 1.0000002, z: 0.99999994}
+    - name: node_dba97df5_cbac_496a_9661_ca80460273f4
+      parentName: node_e0abd9c4_6207_4d57_ba8c_9457224db1be
+      position: {x: 0.0000000013411044, y: 0.00039999827, z: 5.5879353e-11}
+      rotation: {x: -0.000000005587936, y: -0.00000004284084, z: -0.000000007450581, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: node_f0fd47e8_372d_4239_8b68_3bf694726436
+      parentName: node_1496b932_064a_4ab5_aa93_0b40f594bb19
+      position: {x: -0.000000001177541, y: 0.00038241837, z: -2.1536835e-11}
+      rotation: {x: 0.049842753, y: 0.009729484, z: 0.2529906, w: 0.96613497}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.99999976}
+    - name: node_9cfc23e8_8653_48bd_8ed4_7b458fe0bf8a
+      parentName: node_f0fd47e8_372d_4239_8b68_3bf694726436
+      position: {x: 0.0000000019744038, y: 0.0003999999, z: -6.426126e-10}
+      rotation: {x: -0.0000000018626451, y: 0.0000000037252903, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      parentName: node_74295c66_4498_4a0b_a3ee_38db62ff7b5a
+      position: {x: 1.5606928e-10, y: 0.0007065509, z: 5.9604643e-10}
+      rotation: {x: 0.031074597, y: -0.00006199107, z: 0.00001862899, w: 0.9995171}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: node_0e320809_e8f1_4235_85c3_3475a33952a5
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: -0.0005827685, y: 0.0015529075, z: 0.00040041775}
+      rotation: {x: -0.3964487, y: 0.11904838, z: 0.9032073, w: 0.113457404}
+      scale: {x: 0.99999744, y: 0.9999998, z: 0.99999946}
+    - name: node_cc42c9e0_253f_4a1f_a416_2356af89b4df
+      parentName: node_0e320809_e8f1_4235_85c3_3475a33952a5
+      position: {x: 4.0978193e-10, y: 0.00041491285, z: 0.000000002682209}
+      rotation: {x: -0.13060324, y: 0.18319571, z: -0.057823434, w: 0.97264516}
+      scale: {x: 0.9999998, y: 0.9999998, z: 0.99999976}
+    - name: node_216ec84e_c9cf_468a_b205_a6f503025f79
+      parentName: node_cc42c9e0_253f_4a1f_a416_2356af89b4df
+      position: {x: -9.685754e-10, y: 0.00042721102, z: 2.9802322e-10}
+      rotation: {x: -0.108524576, y: 0.036924243, z: 0.12688617, w: 0.985271}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000002}
+    - name: node_1893572a_bbd9_4ec7_a6fb_d35e72f2af3f
+      parentName: node_216ec84e_c9cf_468a_b205_a6f503025f79
+      position: {x: 2.9802322e-10, y: 0.0003999998, z: -2.2351741e-10}
+      rotation: {x: 0.00000001490116, y: 0.00000010896475, z: -0.0000000018626454, w: 1}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: node_1494d1d9_849f_4db1_882a_5666c378acfd
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: -0.00072449824, y: 0.0010727849, z: -0.0007371582}
+      rotation: {x: 0.9137018, y: 0.08311251, z: -0.38500187, w: 0.10007463}
+      scale: {x: 0.999996, y: 0.99999994, z: 0.99999934}
+    - name: node_42929622_97b5_4c7f_9b65_fefb8cd5bd14
+      parentName: node_1494d1d9_849f_4db1_882a_5666c378acfd
+      position: {x: 6.3329936e-10, y: 0.0005814033, z: 0.000000003799796}
+      rotation: {x: -0.13237298, y: -0.036785826, z: 0.05892521, w: 0.98876286}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: node_310b4488_f7d0_4a28_ba56_bce4ced37c78
+      parentName: node_42929622_97b5_4c7f_9b65_fefb8cd5bd14
+      position: {x: -2.2351741e-10, y: 0.0004821437, z: 1.862645e-10}
+      rotation: {x: 0.082671314, y: 0.010398632, z: 0.011710737, w: 0.9964538}
+      scale: {x: 1, y: 0.9999999, z: 0.99999976}
+    - name: node_b15b9314_904c_4b78_86de_f56b4fd93c79
+      parentName: node_310b4488_f7d0_4a28_ba56_bce4ced37c78
+      position: {x: 2.9802322e-10, y: 0.000399999, z: 7.4505804e-11}
+      rotation: {x: 0.000000011175869, y: 0.00000004842877, z: 0.000000016763805, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: node_615f192b_e99e_4a85_b8a7_07776850113d
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: 0.0001899943, y: 0.0017426244, z: 0.00056049397}
+      rotation: {x: 0.20853633, y: 0.21883596, z: 0.92724055, w: -0.22101687}
+      scale: {x: 0.9999998, y: 0.99999976, z: 0.99999964}
+    - name: node_0ae9d532_5e00_4c3a_9600_a63d08cd959a
+      parentName: node_615f192b_e99e_4a85_b8a7_07776850113d
+      position: {x: -2.6077032e-10, y: 0.00041491448, z: 0.0000000015646219}
+      rotation: {x: -0.2355978, y: 0.05223319, z: 0.02032556, w: 0.9702331}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1}
+    - name: node_9e6f8b39_ec38_493f_8512_2f5ef095bb3d
+      parentName: node_0ae9d532_5e00_4c3a_9600_a63d08cd959a
+      position: {x: -8.1956386e-10, y: 0.0003999987, z: -1.4901161e-10}
+      rotation: {x: 0.00000001862645, y: 0.000000020489097, z: -0.00000004470348, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: node_826fa3c1_cab9_4eae_b363_65a52c846a6e
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: -0.00023374813, y: 0.0016461876, z: 0.00058064377}
+      rotation: {x: -0.0681718, y: 0.3210924, z: 0.9172671, w: -0.22555125}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.9999999}
+    - name: node_1aeda79d_a713_4926_825b_7cdbcb0954b8
+      parentName: node_826fa3c1_cab9_4eae_b363_65a52c846a6e
+      position: {x: -0.0000000013550743, y: 0.0004149146, z: 0.0000000018626451}
+      rotation: {x: -0.22143085, y: 0.05252262, z: 0.019562172, w: 0.97356415}
+      scale: {x: 0.99999976, y: 1.0000001, z: 1}
+    - name: node_7235d7de_cb3c_4583_a584_058cc7ae4a25
+      parentName: node_1aeda79d_a713_4926_825b_7cdbcb0954b8
+      position: {x: -0.0000000016391277, y: 0.0003999983, z: 7.4505804e-11}
+      rotation: {x: -0.000000009313227, y: -0.000000081025064, z: -0.00000010430812, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 0.99999994}
+    - name: node_8e550535_5fbb_4150_a8f6_66068a6b25a8
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: 0.00065266714, y: 0.0015226189, z: 0.00028224356}
+      rotation: {x: 0.49322653, y: 0.08307612, z: 0.852722, w: -0.15063593}
+      scale: {x: 0.99999714, y: 0.99999964, z: 0.9999998}
+    - name: node_0c92da86_5ddd_48b1_acc6_f8e9891fdae0
+      parentName: node_8e550535_5fbb_4150_a8f6_66068a6b25a8
+      position: {x: -9.685754e-10, y: 0.00041491556, z: 0.0000000019371509}
+      rotation: {x: -0.14122671, y: 0.013107614, z: -0.11643851, w: 0.98301846}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: node_1394bcd1_5fa1_466f_852a_80c046cc4e08
+      parentName: node_0c92da86_5ddd_48b1_acc6_f8e9891fdae0
+      position: {x: -5.2154064e-10, y: 0.00050123263, z: 0.0000000010430813}
+      rotation: {x: -0.14129126, y: -0.1473021, z: -0.19932815, w: 0.95844}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1}
+    - name: node_2af7a29e_0fcb_463c_b264_3b34d00428dc
+      parentName: node_1394bcd1_5fa1_466f_852a_80c046cc4e08
+      position: {x: 2.2351741e-10, y: 0.0004, z: -0.0000000013411044}
+      rotation: {x: 0.000000007450581, y: -0.0000003054738, z: 0.0000000037252903, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: node_9ddc6f58_2d51_4fc5_acc7_0a17925783fa
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: -0.00038046256, y: 0.0016164943, z: 0.00047989024}
+      rotation: {x: -0.2103537, y: 0.3039648, z: 0.9291634, w: -0.0034821883}
+      scale: {x: 1, y: 1, z: 1.0000005}
+    - name: node_f44a5845_89f3_46c1_868c_3bccd557481a
+      parentName: node_9ddc6f58_2d51_4fc5_acc7_0a17925783fa
+      position: {x: 3.7252902e-11, y: 0.00041491093, z: 0.000000003799796}
+      rotation: {x: -0.22143061, y: 0.05252122, z: 0.019561661, w: 0.97356427}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: node_1a36648d_1681_4c8b_a282_5a493338e604
+      parentName: node_f44a5845_89f3_46c1_868c_3bccd557481a
+      position: {x: 2.9802322e-10, y: 0.0004000029, z: -7.4505804e-11}
+      rotation: {x: -0.000000027939677, y: 0.00000009371433, z: 0.000000040978193, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: node_aff85ff4_4571_47e0_83c8_3dfc1a588c4d
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: 0.0005328489, y: 0.0010310977, z: -0.00093548885}
+      rotation: {x: 0.91987705, y: 0.058455754, z: 0.3566922, w: 0.15224929}
+      scale: {x: 1, y: 0.9999999, z: 1.0000012}
+    - name: node_b8048d00_539d_4fa3_83b3_287393c58d05
+      parentName: node_aff85ff4_4571_47e0_83c8_3dfc1a588c4d
+      position: {x: 5.587935e-10, y: 0.0005814014, z: 0.000000003427267}
+      rotation: {x: -0.21601568, y: -0.051252402, z: 0.012980008, w: 0.9749574}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: node_b30c7704_7e5c_41cd_8686_b39205a24f46
+      parentName: node_b8048d00_539d_4fa3_83b3_287393c58d05
+      position: {x: -5.7742e-10, y: 0.00048213883, z: -4.842877e-10}
+      rotation: {x: 0.16920355, y: 0.011379731, z: 0.010760001, w: 0.9854567}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: node_3ebadd77_5c7e_43d2_8cd8_5104538759d0
+      parentName: node_b30c7704_7e5c_41cd_8686_b39205a24f46
+      position: {x: 1.8626451e-11, y: 0.00039999792, z: -3.352761e-10}
+      rotation: {x: 1.7256332e-31, y: 0.00000004278263, z: -0.000000007683411, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: node_b193387a_3e86_4ba9_8aac_9f6e68e11afe
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: -0.00071935245, y: 0.001542944, z: -0.000019313544}
+      rotation: {x: 0.7032945, y: -0.0905988, z: -0.68647337, w: -0.16100655}
+      scale: {x: 1.0000012, y: 1, z: 1}
+    - name: node_5bf760aa_883f_4435_9b29_653db28429c1
+      parentName: node_b193387a_3e86_4ba9_8aac_9f6e68e11afe
+      position: {x: 0.000000001322478, y: 0.00041491358, z: 0.0000000018626451}
+      rotation: {x: -0.16964853, y: -0.024617046, z: -0.109897174, w: 0.9790485}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: node_92fd6f1a_7fca_4afe_9f46_b3de34bf78e6
+      parentName: node_5bf760aa_883f_4435_9b29_653db28429c1
+      position: {x: 4.6100465e-10, y: 0.00042721062, z: 2.9802322e-10}
+      rotation: {x: -0.10877873, y: 0.036169015, z: 0.12003466, w: 0.98612916}
+      scale: {x: 0.9999998, y: 0.99999964, z: 0.9999999}
+    - name: node_6239ca9e_e0a9_46d7_99ff_f903531a7eb9
+      parentName: node_92fd6f1a_7fca_4afe_9f46_b3de34bf78e6
+      position: {x: -4.6566128e-12, y: 0.00040000095, z: 2.2351741e-10}
+      rotation: {x: 0.000000011175873, y: -0.0000000409782, z: -0.000000029802326, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999998}
+    - name: node_b1d3d307_b590_4d67_b582_a023f127172f
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: -0.00017421586, y: 0.001001735, z: -0.0010773859}
+      rotation: {x: 0.9920023, y: 0.07203588, z: 0.0034956918, w: 0.10358586}
+      scale: {x: 0.9999992, y: 0.9999997, z: 0.99999845}
+    - name: node_96e2e35e_8383_4ce8_b81b_2ea5e52aa770
+      parentName: node_b1d3d307_b590_4d67_b582_a023f127172f
+      position: {x: 4.842877e-10, y: 0.0005814063, z: 0.0000000036507843}
+      rotation: {x: -0.21601532, y: -0.051253058, z: 0.0129796155, w: 0.97495747}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: node_ad4e4da0_7f18_4f5d_8ed0_54bd78fe76fc
+      parentName: node_96e2e35e_8383_4ce8_b81b_2ea5e52aa770
+      position: {x: -2.6077032e-10, y: 0.00048214346, z: -8.9406965e-10}
+      rotation: {x: 0.16920343, y: 0.01137965, z: 0.010760062, w: 0.9854567}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000004}
+    - name: node_c6036862_c52b_48df_b323_6fcd9757cdab
+      parentName: node_ad4e4da0_7f18_4f5d_8ed0_54bd78fe76fc
+      position: {x: -3.0267983e-11, y: 0.0003999983, z: 3.7252902e-11}
+      rotation: {x: -0.000000013038514, y: -9.3132235e-10, z: -0.000000007450581, w: 1}
+      scale: {x: 1, y: 1, z: 1.0000004}
+    - name: node_d31d6b39_9c58_4bf1_87eb_8f18694cd0a0
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: -0.00008096035, y: 0.0019707822, z: 0.00012887857}
+      rotation: {x: -0.3862264, y: -0.48011836, z: -0.5758362, w: 0.5373345}
+      scale: {x: 0.99999976, y: 0.99999994, z: 0.99999976}
+    - name: node_873709a8_dca6_4010_adf9_4d6eb6f5b360
+      parentName: node_d31d6b39_9c58_4bf1_87eb_8f18694cd0a0
+      position: {x: -5.2154064e-10, y: 0.00039999987, z: 0}
+      rotation: {x: 0.00000003655441, y: 0.000000067055225, z: -0.00000003480818, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: node_f83930ef_36e1_4769_a52d_71caaa6fe1b3
+      parentName: node_4d796e28_accc_4d84_abd3_1ce315e23a2b
+      position: {x: 0.00074976654, y: 0.0013540718, z: -0.00036255072}
+      rotation: {x: 0.73905224, y: 0.09902835, z: 0.65281576, w: -0.1335169}
+      scale: {x: 0.99999976, y: 0.9999997, z: 0.99999994}
+    - name: node_647a347d_1186_4193_91f4_86bb5d0c8b2d
+      parentName: node_f83930ef_36e1_4769_a52d_71caaa6fe1b3
+      position: {x: 4.5634804e-10, y: 0.00041491337, z: 0.0000000029057263}
+      rotation: {x: -0.25433302, y: -0.014945832, z: -0.11162469, w: 0.96053696}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_f4ab1924_20e8_45ff_8475_7116d69fc0a0
+      parentName: node_647a347d_1186_4193_91f4_86bb5d0c8b2d
+      position: {x: 1.5832484e-10, y: 0.00042720666, z: 1.4901161e-10}
+      rotation: {x: -0.11340699, y: 0.016730271, z: -0.05302815, w: 0.99199146}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000001}
+    - name: node_2aac1fe4_97cd_4b25_9ab5_f5ccf2fd3da1
+      parentName: node_f4ab1924_20e8_45ff_8475_7116d69fc0a0
+      position: {x: 5.122274e-11, y: 0.0003999979, z: 5.9604643e-10}
+      rotation: {x: -0.0000000074505815, y: 0.000000048428777, z: 0.0000000037252907, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: node_8b9922ac_f1c8_410a_856e_8a3624655bb3
+      parentName: node_74295c66_4498_4a0b_a3ee_38db62ff7b5a
+      position: {x: -0.00028905435, y: -0.0003361489, z: 0.0000832709}
+      rotation: {x: 0.6948361, y: -0.6935639, z: 0.13440813, w: 0.13456024}
+      scale: {x: 0.99999994, y: 1.0000002, z: 0.9999998}
+    - name: node_bd4aa0e9_e90b_459c_85f6_595c83ff72f1
+      parentName: node_8b9922ac_f1c8_410a_856e_8a3624655bb3
+      position: {x: 0.0000000010017538, y: 0.000382419, z: -9.231735e-10}
+      rotation: {x: 0.04987765, y: -0.009862158, z: -0.25298387, w: 0.96613365}
+      scale: {x: 0.99999994, y: 0.99999976, z: 0.9999997}
+    - name: node_47b82379_78aa_428f_a3a8_4e09fc425615
+      parentName: node_bd4aa0e9_e90b_459c_85f6_595c83ff72f1
+      position: {x: 0.0000000021606683, y: 0.0004000011, z: -1.9557773e-10}
+      rotation: {x: 0.0000000149011585, y: 0.0000000037252899, z: 0.000000014901159, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: node_d68d012f_62b8_4e97_86ba_f51f0ce74b63
+      parentName: node_8b9922ac_f1c8_410a_856e_8a3624655bb3
+      position: {x: -2.933666e-10, y: 0.0007648371, z: -0.0000000011955853}
+      rotation: {x: 0.053081084, y: -0.09509783, z: -0.49540824, w: 0.8618059}
+      scale: {x: 0.99999976, y: 0.99999976, z: 0.9999994}
+    - name: node_05ac8e50_5919_4a39_8cda_3ee3b84c3011
+      parentName: node_d68d012f_62b8_4e97_86ba_f51f0ce74b63
+      position: {x: -3.72529e-10, y: -0.0000000054761764, z: -2.6775523e-11}
+      rotation: {x: -0.000000042163887, y: 0.10968161, z: 0.000000044974815, w: 0.99396676}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000005}
+    - name: node_9439a851_f603_4a43_b2e1_985c1d8a724e
+      parentName: node_05ac8e50_5919_4a39_8cda_3ee3b84c3011
+      position: {x: -0.0000000010430813, y: 0.0005632093, z: -2.6077032e-10}
+      rotation: {x: 0.8981759, y: 0.41632417, z: -0.114652045, w: -0.0825177}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: node_f6ca02b7_7d61_46e1_93e2_fcd7ea595e0f
+      parentName: node_9439a851_f603_4a43_b2e1_985c1d8a724e
+      position: {x: -0.000000001885928, y: 0.00039999976, z: 1.11758706e-10}
+      rotation: {x: 0.00000003818423, y: -0.000000014901163, z: 0.000000033527616, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: node_f580d0a0_6bae_4878_a5bf_8b07f7f96973
+      parentName: node_05ac8e50_5919_4a39_8cda_3ee3b84c3011
+      position: {x: -0.0000000017881393, y: 0.0011264221, z: -1.862645e-10}
+      rotation: {x: 0.000000009327312, y: -0.054924097, z: 0.00000013431324, w: 0.9984906}
+      scale: {x: 1, y: 1, z: 0.9999998}
+    - name: node_c1169360_ef2b_4d51_a094_228859acd5e7
+      parentName: node_f580d0a0_6bae_4878_a5bf_8b07f7f96973
+      position: {x: -0.000000001490116, y: 0.000399997, z: -7.4505804e-11}
+      rotation: {x: -0.0000000018626451, y: 0.000000007450581, z: -0.000000022351745, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: node_27d68f53_4e72_46c6_ac1e_7f4cb3872ef0
+      parentName: node_d68d012f_62b8_4e97_86ba_f51f0ce74b63
+      position: {x: -0.0000000017881393, y: 0.0022528449, z: -2.3515895e-10}
+      rotation: {x: 0.61654496, y: -0.0000000073931345, z: 0.000000104095406, w: 0.7873198}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000002}
+    - name: node_485a4c9e_5713_4415_a4cf_cd6dd4e09265
+      parentName: node_27d68f53_4e72_46c6_ac1e_7f4cb3872ef0
+      position: {x: -0.0000000011920929, y: 0.0004000005, z: -1.4901161e-10}
+      rotation: {x: 0.00000006705523, y: 1.7763568e-15, z: 0.000000014901161, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.99999994}
+    - name: node_33d16134_af51_4536_91e2_7e4dbcf61688
+      parentName: node_d68d012f_62b8_4e97_86ba_f51f0ce74b63
+      position: {x: -0.0000000025331974, y: 0.0022528453, z: -3.958121e-11}
+      rotation: {x: 0.016484722, y: 0.000000022811022, z: 0.99986416, w: 0.000000075091044}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000006}
+    - name: node_acf7d5c3_2d7a_4224_b0af_68ce441c4593
+      parentName: node_33d16134_af51_4536_91e2_7e4dbcf61688
+      position: {x: 2.9802322e-10, y: 0.0004000011, z: -1.8626451e-11}
+      rotation: {x: -0.000000009313226, y: 0.0000000013969839, z: 0.00000020861623, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 0.99999994}
+    - name: node_c2129c28_0059_4bf7_81e6_c42335cfdd58
+      parentName: node_d68d012f_62b8_4e97_86ba_f51f0ce74b63
+      position: {x: -0.000000002235174, y: 0.002252845, z: 8.614734e-11}
+      rotation: {x: -0.20038636, y: -0.00000027519977, z: 0.0000003802415, w: 0.97971696}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: node_79062e68_78c2_463b_b7e7_8f6d85a5c057
+      parentName: node_c2129c28_0059_4bf7_81e6_c42335cfdd58
+      position: {x: 0.0000000011920929, y: 0.0022533892, z: 3.72529e-10}
+      rotation: {x: 0.14804083, y: 0.34425634, z: -0.14287773, w: 0.9160554}
+      scale: {x: 1.0000001, y: 1, z: 0.9999998}
+    - name: node_2e8d4d34_6858_4eff_a842_cee5eb9cb8c0
+      parentName: node_79062e68_78c2_463b_b7e7_8f6d85a5c057
+      position: {x: 0.00007319182, y: 0.00082357455, z: -0.00003834486}
+      rotation: {x: -0.0025602786, y: 0.013853473, z: 0.021255678, w: 0.9996748}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: node_2d9699bd_c6f0_498c_9e1e_a64b109aa2bd
+      parentName: node_2e8d4d34_6858_4eff_a842_cee5eb9cb8c0
+      position: {x: 1.4901161e-10, y: 0.000406596, z: -2.9802322e-10}
+      rotation: {x: 0.062371805, y: 0.024319297, z: 0.007964407, w: 0.9977249}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_55f2ffe1_a371_40a0_a09d_e86989e9a076
+      parentName: node_2d9699bd_c6f0_498c_9e1e_a64b109aa2bd
+      position: {x: 5.9604643e-10, y: 0.00024464965, z: 5.9604643e-10}
+      rotation: {x: -0.0072384146, y: 0.0000016621051, z: 0.0000011613897, w: 0.99997383}
+      scale: {x: 1.0000004, y: 1, z: 1.0000004}
+    - name: node_3882f642_8122_4f2b_8958_2f8d6cab13b4
+      parentName: node_55f2ffe1_a371_40a0_a09d_e86989e9a076
+      position: {x: 1.4901161e-10, y: 0.0004000001, z: 0}
+      rotation: {x: -0.0000012516978, y: -0.0000004317845, z: -0.0000005271287, w: 1}
+      scale: {x: 0.99999976, y: 0.9999998, z: 0.9999999}
+    - name: node_3ab42124_ef69_45f4_85b5_3243867626f8
+      parentName: node_79062e68_78c2_463b_b7e7_8f6d85a5c057
+      position: {x: 0.00024944768, y: 0.000820155, z: -0.0000069287416}
+      rotation: {x: 0.12095451, y: -0.020300563, z: -0.12180155, w: 0.98494786}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: node_234516e0_97aa_42d4_9c96_73910045b6f7
+      parentName: node_3ab42124_ef69_45f4_85b5_3243867626f8
+      position: {x: -2.9802322e-10, y: 0.00035905663, z: -5.9604643e-10}
+      rotation: {x: -0.062905975, y: 0.0021426603, z: -0.0068689855, w: 0.9979935}
+      scale: {x: 1, y: 1.0000002, z: 1}
+    - name: node_a66a5d9e_52c0_4e24_9b51_24dfdae77c96
+      parentName: node_234516e0_97aa_42d4_9c96_73910045b6f7
+      position: {x: 1.4901161e-10, y: 0.00022075362, z: 5.9604643e-10}
+      rotation: {x: -0.10479177, y: 0.0000034874465, z: -0.0000025135082, w: 0.9944942}
+      scale: {x: 1.0000002, y: 1, z: 0.99999994}
+    - name: node_b5603c23_db7c_4ee5_8307_0976216a8486
+      parentName: node_a66a5d9e_52c0_4e24_9b51_24dfdae77c96
+      position: {x: -2.9802322e-10, y: 0.00039999894, z: 5.9604643e-10}
+      rotation: {x: -0.00000032782555, y: -0.0000017415733, z: 0.0000011175871, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: node_3c7ee113_bbb6_4481_9da3_a08f18e43d91
+      parentName: node_79062e68_78c2_463b_b7e7_8f6d85a5c057
+      position: {x: -0.000086626555, y: 0.0008224162, z: -0.000027229189}
+      rotation: {x: -0.05960949, y: 0.0872422, z: 0.07501088, w: 0.9915689}
+      scale: {x: 0.9999995, y: 0.99999964, z: 0.99999994}
+    - name: node_0d45098c_1cb4_4e39_93e8_ba0faa321d18
+      parentName: node_3c7ee113_bbb6_4481_9da3_a08f18e43d91
+      position: {x: 2.9802322e-10, y: 0.00032387942, z: -0.0000000011920929}
+      rotation: {x: 0.074250594, y: 0.00000094043804, z: -0.0000008050226, w: 0.99723965}
+      scale: {x: 1, y: 0.99999976, z: 1}
+    - name: node_94b1ee29_7ec7_46bb_b5b1_4273f095efb0
+      parentName: node_0d45098c_1cb4_4e39_93e8_ba0faa321d18
+      position: {x: 1.4901161e-10, y: 0.00022919527, z: 0.0000000011920929}
+      rotation: {x: -0.046854727, y: -0.00000017155176, z: 0.00000016222829, w: 0.9989017}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: node_a6b1fb7b_e802_4e28_a9da_2d30cd2fd6f3
+      parentName: node_94b1ee29_7ec7_46bb_b5b1_4273f095efb0
+      position: {x: 8.9406965e-10, y: 0.00040000066, z: -8.9406965e-10}
+      rotation: {x: -0.000000104308135, y: -0.00000042188915, z: 0.0000003725291, w: 1}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: node_8bdc91df_3e14_4789_9272_bc4c013c29d2
+      parentName: node_79062e68_78c2_463b_b7e7_8f6d85a5c057
+      position: {x: -0.0002487278, y: 0.00076927093, z: 0.00002980411}
+      rotation: {x: -0.10990448, y: 0.21710768, z: 0.14145903, w: 0.95957}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.99999994}
+    - name: node_447b9279_e9ba_418d_ae2d_a4397f9a4927
+      parentName: node_8bdc91df_3e14_4789_9272_bc4c013c29d2
+      position: {x: -2.2351741e-10, y: 0.0002504316, z: -2.9802322e-10}
+      rotation: {x: 0.07825627, y: -0.0000019477804, z: -0.0000014834892, w: 0.9969333}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1}
+    - name: node_2d9d31b6_2103_4879_a229_d7e1f9c75014
+      parentName: node_447b9279_e9ba_418d_ae2d_a4397f9a4927
+      position: {x: -7.4505804e-11, y: 0.00015433162, z: -5.9604643e-10}
+      rotation: {x: -0.05819793, y: 0.0000032549012, z: 0.0000010019386, w: 0.9983051}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_90dd4941_121d_46ca_876f_15983573f749
+      parentName: node_2d9d31b6_2103_4879_a229_d7e1f9c75014
+      position: {x: -4.4703483e-10, y: 0.00039999932, z: 2.9802322e-10}
+      rotation: {x: -0.0000013187528, y: -0.0000015543774, z: 0.0000003427267, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 0.99999994}
+    - name: node_b81b6038_6d55_482c_9397_09f5cb4eb080
+      parentName: node_79062e68_78c2_463b_b7e7_8f6d85a5c057
+      position: {x: 0.00023162752, y: 0.0001439695, z: 0.00007266849}
+      rotation: {x: -0.09634393, y: -0.49404, z: -0.2557788, w: 0.8253603}
+      scale: {x: 0.99999994, y: 0.9999997, z: 0.9999999}
+    - name: node_3961d9a8_49bf_40d9_b06b_16a14e4ccdba
+      parentName: node_b81b6038_6d55_482c_9397_09f5cb4eb080
+      position: {x: -0, y: 0.00042728035, z: -1.4901161e-10}
+      rotation: {x: 0.0135998605, y: -0.0000043906625, z: 0.00000084571934, w: 0.99990755}
+      scale: {x: 0.99999976, y: 1.0000001, z: 1}
+    - name: node_af9101e1_9ed9_4f21_bbad_1c0f8947cb09
+      parentName: node_3961d9a8_49bf_40d9_b06b_16a14e4ccdba
+      position: {x: -2.9802322e-10, y: 0.0002571184, z: -1.4901161e-10}
+      rotation: {x: -0.1456547, y: 0.050506864, z: 0.020155013, w: 0.9878399}
+      scale: {x: 0.9999996, y: 0.9999996, z: 0.99999934}
+    - name: node_b7aa843e_5830_475d_8ab5_88174c0c5333
+      parentName: node_af9101e1_9ed9_4f21_bbad_1c0f8947cb09
+      position: {x: -5.9604643e-10, y: 0.0003999999, z: 0.000000001117587}
+      rotation: {x: 0.00000002980232, y: -0.000000020489093, z: -0.000000013038514, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: node_93908b61_1106_4a2d_a6a0_aa19ef45c26f
+      parentName: node_c2129c28_0059_4bf7_81e6_c42335cfdd58
+      position: {x: -1.4901161e-10, y: 0.00008070156, z: -0.00006052546}
+      rotation: {x: -0.00000019784405, y: -0.063845, z: 0.00000007465813, w: 0.99795985}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: node_cc3fcd4e_08ac_43b2_9199_6e967b38dd98
+      parentName: node_93908b61_1106_4a2d_a6a0_aa19ef45c26f
+      position: {x: -0.0000000016391277, y: 0.00039999923, z: 1.862645e-10}
+      rotation: {x: 0.000000044703476, y: 0.000000033527606, z: 2.6469728e-23, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000002}
+    - name: node_b64a3287_39bf_41a2_8fdd_838a5d0d6b00
+      parentName: node_c2129c28_0059_4bf7_81e6_c42335cfdd58
+      position: {x: -0.0000000023841857, y: 8.9406965e-10, z: -6.705522e-10}
+      rotation: {x: -0.00000021153235, y: -0.21135572, z: -0.00000010671901, w: 0.97740924}
+      scale: {x: 0.9999999, y: 1, z: 0.9999997}
+    - name: node_727cc0a4_186c_4e9b_a78c_21d7dff5212b
+      parentName: node_b64a3287_39bf_41a2_8fdd_838a5d0d6b00
+      position: {x: 2.9802322e-10, y: 0.0011266902, z: 3.72529e-10}
+      rotation: {x: -0.00000050310354, y: -0.21135394, z: -0.0000012043996, w: 0.9774096}
+      scale: {x: 1.0000002, y: 1, z: 1.0000002}
+    - name: node_c6daea26_c9d2_4772_ae4e_a587cfb33675
+      parentName: node_727cc0a4_186c_4e9b_a78c_21d7dff5212b
+      position: {x: -2.9802322e-10, y: 0.00040000005, z: -2.9802322e-10}
+      rotation: {x: 0.0000008419156, y: -0.000002179295, z: 0.0000010579826, w: 1}
+      scale: {x: 0.9999998, y: 1, z: 1}
+    - name: node_f5a587d8_a88a_432c_b7c9_7c014944b6b2
+      parentName: node_d68d012f_62b8_4e97_86ba_f51f0ce74b63
+      position: {x: -0.0000000019371509, y: 0.0013436375, z: -0.000020175243}
+      rotation: {x: -0.7060391, y: 0.03883416, z: 0.038839724, w: 0.7060399}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: node_a52b167e_d83b_45a4_a80a_acd32bcf5833
+      parentName: node_f5a587d8_a88a_432c_b7c9_7c014944b6b2
+      position: {x: -7.45058e-10, y: 0.00039999984, z: 5.2154064e-10}
+      rotation: {x: -0.00000001490116, y: 0.0000038072467, z: 0.00000002142042, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: node_d09ede86_666a_4280_ad49_e53d062bdaf4
+      parentName: node_74295c66_4498_4a0b_a3ee_38db62ff7b5a
+      position: {x: 2.1827872e-13, y: -8.381903e-10, z: -1.11758706e-10}
+      rotation: {x: -0.00000012665987, y: -0.00006153826, z: -0.000000008889856, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_f4b517af_ae17_434b_af5f_ee7080921e1c
+      parentName: node_d09ede86_666a_4280_ad49_e53d062bdaf4
+      position: {x: -1.4551915e-13, y: 0.0004000007, z: 3.5273842e-10}
+      rotation: {x: 0.0000000037252907, y: 5.456969e-12, z: 9.094948e-13, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: node_96f6ef5d_914a_404c_bea2_4f2ce0731397
+      parentName: node_e3b4e83f_58f6_4d09_ad55_de2ecbaf9ce8
+      position: {x: 0.0005296945, y: 0.000468417, z: 0.0003139772}
+      rotation: {x: -0.48597193, y: 0.36645886, z: 0.61809343, w: -0.49749342}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: node_80796efa_dc0f_42bf_8fb1_6a1324580a17
+      parentName: node_96f6ef5d_914a_404c_bea2_4f2ce0731397
+      position: {x: 2.3283064e-12, y: -0.0000000032782554, z: -0.000000005699694}
+      rotation: {x: 0.000000027968778, y: -0.000000828877, z: -0.0000004812609, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: node_4711951c_7c7d_441b_b3b8_5b2b8642f255
+      parentName: node_80796efa_dc0f_42bf_8fb1_6a1324580a17
+      position: {x: -0.0000000015459954, y: 0.00040000005, z: 3.7252902e-11}
+      rotation: {x: -0.0000000016225382, y: -1.110223e-16, z: -2.3283062e-10, w: 1}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+    - name: node_a4ca614c_0834_4054_8607_73bfb7a5a88c
+      parentName: node_e3b4e83f_58f6_4d09_ad55_de2ecbaf9ce8
+      position: {x: -0.0005297365, y: 0.0004684168, z: 0.00031397556}
+      rotation: {x: 0.61871004, y: -0.49693197, z: -0.4853471, w: 0.3670078}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000005}
+    - name: node_5b15cbe9_f9fb_449e_90b4_f6a8b09484d5
+      parentName: node_a4ca614c_0834_4054_8607_73bfb7a5a88c
+      position: {x: -0.0000000016042031, y: -0.0000000054389235, z: -0.0000000033527612}
+      rotation: {x: -0.00000021779124, y: 0.000009784476, z: -0.0000000030267988, w: 1}
+      scale: {x: 0.9999998, y: 0.9999999, z: 1.0000001}
+    - name: node_c162c40f_45db_456d_8cb3_d18742937056
+      parentName: node_5b15cbe9_f9fb_449e_90b4_f6a8b09484d5
+      position: {x: -0.0000000011641532, y: 0.00040000037, z: -7.4505804e-11}
+      rotation: {x: 0.000000012856617, y: -0.0000000037252903, z: -4.656613e-10, w: 1}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: node_d85df6dc_0e28_46a0_8e1b_bade6629f645
+      parentName: node_e3b4e83f_58f6_4d09_ad55_de2ecbaf9ce8
+      position: {x: -0.0006703343, y: 0.0014605107, z: -0.000039567345}
+      rotation: {x: 0.0000003539025, y: -0.00000038139152, z: 0.00000037253022, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: node_84f9f5a8_195e_4660_94b5_86af03fbd117
+      parentName: node_d85df6dc_0e28_46a0_8e1b_bade6629f645
+      position: {x: 0.000000005662441, y: -0.00000017360522, z: -0.0000000048673243}
+      rotation: {x: -0.00000028312212, y: 0.000000033076606, z: -0.00000052017225, w: 1}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: node_9848b5fb_58e4_4812_846a_7438228a5a61
+      parentName: node_84f9f5a8_195e_4660_94b5_86af03fbd117
+      position: {x: -0, y: 0.00040000174, z: -6.705522e-10}
+      rotation: {x: -0.000000022351742, y: -1.4210855e-14, z: 5.684342e-13, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_f9904a5e_b717_4a11_963e_39aadaad8f37
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: 0.0017960095, y: 0.000640567, z: -0.000081603954}
+      rotation: {x: 0.70695424, y: 0.055660438, z: 0.7042747, w: 0.03338845}
+      scale: {x: 1, y: 1.0000001, z: 0.99999887}
+    - name: node_19e8cce0_e22c_4f5a_8cc1_8740f86fa72c
+      parentName: node_f9904a5e_b717_4a11_963e_39aadaad8f37
+      position: {x: -7.4505804e-11, y: 0.0012575212, z: 1.4901161e-10}
+      rotation: {x: -0.0000004209578, y: -0.00000023914708, z: 0.0000000326836, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_a76bfb29_9013_4848_96ed_43b31fc0c854
+      parentName: node_19e8cce0_e22c_4f5a_8cc1_8740f86fa72c
+      position: {x: 9.685754e-10, y: 0.0011896582, z: -0.000000005960464}
+      rotation: {x: 0.00000024773178, y: 0.0000002518318, z: -0.00000004458707, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: node_0123b298_1cd1_427c_940e_4669cb1d1b9e
+      parentName: node_a76bfb29_9013_4848_96ed_43b31fc0c854
+      position: {x: -0, y: 0.00040000136, z: -1.4901161e-10}
+      rotation: {x: -0.0000000018626451, y: 6.184564e-11, z: -1.4551915e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_fb320d39_580e_4c6b_8637_f02a5dc1fbe8
+      parentName: node_2ec5535e_f4bd_46d2_a429_6e4a22ac44be
+      position: {x: 0.0008305147, y: 0.0010508267, z: 0.00070969394}
+      rotation: {x: 0.15914467, y: 0.08943773, z: 0.98306316, w: -0.016145563}
+      scale: {x: 0.9999992, y: 1.0000002, z: 0.9999929}
+    - name: node_23ea9a00_81d2_4dde_aa64_866e3e3ae304
+      parentName: node_fb320d39_580e_4c6b_8637_f02a5dc1fbe8
+      position: {x: -0.0000000012665987, y: 0.00095303205, z: -0.000000005364418}
+      rotation: {x: -0.00000007450579, y: -0.00000006996561, z: -0.00000018347055, w: 1}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1.0000002}
+    - name: node_0c3af5c1_5e99_4530_80eb_6c961f6b490c
+      parentName: node_23ea9a00_81d2_4dde_aa64_866e3e3ae304
+      position: {x: 0.00000000230968, y: 0.0009531946, z: 0.0000000062584875}
+      rotation: {x: 0.000000025145706, y: 0.0000000037252899, z: 0.00000010523944, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: node_530332d6_9d39_4a4f_ba5e_5ea7eccd7c21
+      parentName: node_0c3af5c1_5e99_4530_80eb_6c961f6b490c
+      position: {x: -1.862645e-10, y: 0.00039999885, z: 2.9802322e-10}
+      rotation: {x: 0.0000000027939675, y: 9.313227e-10, z: -0.0000000018626451, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: node_49b6d12c_5c8d_4125_9858_aad29e584056
+      parentName: node_0b1946d9_ef65_4f99_9bce_3dfad2e8673d
+      position: {x: 4.0978193e-10, y: 9.313225e-11, z: -1.5273457e-10}
+      rotation: {x: -0.4807941, y: -0.5184949, z: -0.48079327, w: 0.5184958}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000002}
+    - name: node_f6a64bd1_6a59_4244_bd1b_d5ce4bb74188
+      parentName: node_49b6d12c_5c8d_4125_9858_aad29e584056
+      position: {x: 9.947598e-16, y: 0.00040000066, z: 9.313225e-11}
+      rotation: {x: -0.000000011175873, y: -0.0000000049531073, z: -0.0000000019248887, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: node_ebe7f9fa_f178_4f25_9161_e3fa8511dc64
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_f3e4e1e9_0412_4a45_be59_e06e42de7697
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_f75af241_a2ca_44a5_ba53_819262816870
+      parentName: node_48eea1fa_b288_4425_b586_4cda7ee358e3
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
